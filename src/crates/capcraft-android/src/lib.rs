@@ -31,6 +31,8 @@ use std::sync::{Mutex, OnceLock};
 
 use concat_host::{AppDirs, Titles};
 
+pub mod ai;
+mod ai_core;
 #[cfg(target_os = "android")]
 pub mod android;
 pub mod background;
